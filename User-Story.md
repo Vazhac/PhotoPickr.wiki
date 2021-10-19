@@ -35,6 +35,6 @@
     - When clicking this button/link the user is automatically logged in as a Demo User (a previously created account for testing) without the need to fill out the signup/login form. 
     - The user is redirected as if they successfully completed the Log In form.
 
-## Auth Styling Complete
+## Auth Styling
 - As a User, I would like to see at least basic styling on the signup and login forms so that the application doesn’t appear too similarly to the default application provided. 
     - Sign up and Login forms have been styled appropriately. 
