@@ -12,10 +12,10 @@
 
 ## Log in
 - As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
-    - When I'm on the log-in page:
-        - I would like to be able to enter my email on a clearly laid out form.
-            - I would like to be able to enter my password if my email is found in the database.
-        - I would like the website to log me in upon successful completion of the log-in form.
+   - When I'm on the log-in page:
+       - I would like to be able to enter my email on a clearly laid out form.
+           - I would like to be able to enter my password if my email is found in the database.
+       - I would like the website to log me in upon successful completion of the log-in form.
             - So that I can seamlessly access the site's functionality
         - When I enter invalid information into the log-in form:
             - I would like the website to inform me of the validation I failed to pass,
