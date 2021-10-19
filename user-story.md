@@ -1,0 +1,11 @@
+## Sign Up
+- As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
+    - When I'm on the sign-up page:
+        - I would like to be able to enter my email, first name, last name, and preferred password on a clearly laid out form.
+            - So that I can log in properly in the future
+        - I would like the website to log me in upon successful completion of the sign-up form.
+            - So that I can access the site's main functionality
+        - When I enter invalid information into the sign-up form
+            - I would like the website to inform me of the necessary changes to make the specific inputs valid
+            - I would like the form to repopulate itself with the past valid inputs
+                - So that I can try again without needing to refill the inputs that I already had valid information in
