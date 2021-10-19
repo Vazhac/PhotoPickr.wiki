@@ -1,17 +1,17 @@
 Welcome to the Flickr-Clone wiki!
 
-{NAME OF APP} Feature List
+{PhotoPickr} Feature List
 - New Account Creation, login, log out, and guest/demo login -
 Users can sign up, log in, and log out.
 Users can use a demo login to try the site
 Users can't use certain features without logging in.
 Logged-in users are directed to their own home page.
-- Dashboard and Portfolio -
-Logged in users can view their earnings
-Logged in users can view their buying power
-Logged in users can view the stocks in their 'Watch List'
-Logged in users can view stories related to stocks they are invested in
-Logged in users can create / remove a watchlists
+- Dashboard -
+Logged in users can view their Albums
+Logged in users can view their photos
+Logged in users can view the photos in their 'Favorites'
+Logged in users can view their comments
+Logged in users can create / remove an album/photo from their Favorites
 - Albums Page -
 Logged in users can view the current album's relevant information, such as photos, comments, and likes 
 Logged in users can create and delete their own albums
