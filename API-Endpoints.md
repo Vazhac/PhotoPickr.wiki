@@ -15,6 +15,9 @@
       - endpoint = '/<int:id>/albums/<int:album_id>' methods=["POST", "PATCH", "DELETE"]
       - endpoint = '/<int:id>/albums' methods=["GET", "POST", "DELETE"]
         - updates user_albums
+      - endpoint = '/<int:id>/favorites' methods=["POST", "PATCH", "DELETE"]
+        - updates favorites
+
 
    - BP = '/photos'
      - endpoint = '/photos' methods=["POST", "PATCH", "DELETE"]
