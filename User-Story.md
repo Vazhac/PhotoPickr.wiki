@@ -38,3 +38,38 @@
 ## Auth Styling
 - As a User, I would like to see at least basic styling on the signup and login forms so that the application doesn’t appear too similarly to the default application provided. 
     - Sign up and Login forms have been styled appropriately. 
+
+## Splash page
+- As an unregistered and/or unauthorized user, I want to be able to interact with multiple things:
+    - I would like to be able to click a button that allows me to log in:
+        - When I click this, a form should pop up so that I may enter my credentials
+            - So that I can access the main site
+    - I would like to be able to click a button that allows me to sign up:
+        - When I click this, a form should pop up so that I may create an account
+            - So that I can access the main site
+    - I would like to be able to view the main functionality and get a feel for how the site works
+
+## Dashboard
+- As a logged in user:
+    - I want to see recently uploaded photos displayed on the main page, as well as the albums.
+    - I want to be able to click on an upload form that allows me to post a photo/album.
+    - I want to have a favorites section that shows all of my favorited photos or albums.
+        - When I access the Favorites List:
+            - I should be able to add multiple albums
+            - I should be able to navigate to each album and see all of the photos in that album.
+                - I should be able to access each album and see the photos in that album specifically on a separate page
+                - I should have the option to interact with each photo, such as deleting it from my album
+- As a newly registered logged in user I want my dashboard to be filled with recent photos that I can add to my favorites
+
+## Photo Page
+- As a logged in user:
+    - I should be able to click on an individual photo in an album or the dashboard and view it on a separate page with its relevant information
+        - If the photo belongs to me:
+            - I should be able to edit/delete the photo
+        - I should be able to add the photo to my favorites or to an album
+        - I should be able to view comments under the photo I clicked on.
+            - I should be able to create/edit/delete a comment on each individual photo.
+
+## Search Bonus
+- I should be able to search for any tag or album currently available on our site.
+- The search should dynamically update the results based on what I have entered into the search field.
