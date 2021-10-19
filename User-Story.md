@@ -51,7 +51,16 @@
             - I should be able to edit/delete the photo
         - I should be able to add the photo to my favorites or to an album
         - I should be able to view comments under the photo I clicked on.
-            - I should be able to create/edit/delete a comment on each individual photo.
+            - I should be able to create/edit/delete my own comment on each individual photo.
+
+## Album Page
+- As a logged in user:
+    - I should be able to click on an individual album in the list of albums or the dashboard and view it on a separate page with its relevant information
+        - If the album belongs to me:
+            - I should be able to edit/delete the album
+        - I should be able to add the album to my favorites
+        - I should be able to view comments under the album I clicked on.
+            - I should be able to create/edit/delete my own comment on each individual album.
 
 ## Log out
 - As a logged In User, I can log out of my account so I can ensure it isn’t used without my permission. 
