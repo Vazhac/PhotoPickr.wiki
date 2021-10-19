@@ -45,7 +45,7 @@
 | Column Name    	| Data Type   	| Details          	|
 |----------------	|-------------	|------------------	|
 | id             	| integer     	| primary key      	|
-| album_name          	| String(50)  	| not null, unique      |
+| album_name          	| String(50)  	| not null              |
 | photo_id         	| integer  	| not null         	|
 | album_id              | integer       | not null              |
 | createdAt      	| datetime    	| not null         	|
