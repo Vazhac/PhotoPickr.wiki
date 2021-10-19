@@ -9,3 +9,15 @@
             - I would like the website to inform me of the necessary changes to make the specific inputs valid
             - I would like the form to repopulate itself with the past valid inputs
                 - So that I can try again without needing to refill the inputs that I already had valid information in
+
+## Log in
+- As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
+    - When I'm on the log-in page:
+        - I would like to be able to enter my email on a clearly laid out form.
+            - I would like to be able to enter my password if my email is found in the database.
+        - I would like the website to log me in upon successful completion of the log-in form.
+            - So that I can seamlessly access the site's functionality
+        - When I enter invalid information into the log-in form:
+            - I would like the website to inform me of the validation I failed to pass,
+              and repopulate the form with my valid entries (except my password).
+                - So that I can try again without needing to refill the forms I entered valid information into.
