@@ -45,7 +45,7 @@
 | Column Name    	| Data Type   	| Details          	|
 |----------------	|-------------	|------------------	|
 | id             	| integer     	| primary key      	|
-| name          	| String(50)  	| not null, unique      |
+| album_name          	| String(50)  	| not null, unique      |
 | photo_id         	| integer  	| not null         	|
 | album_id              | integer       | not null              |
 | createdAt      	| datetime    	| not null         	|
@@ -54,3 +54,13 @@
 
 <br>
 <br>
+
+## Comments
+| Column Name    	| Data Type   	| Details          	|
+|----------------	|-------------	|------------------	|
+| id             	| integer     	| primary key      	|
+| album_id       	| integer  	| foreign key        	|
+| photo_id        	| string(50)  	| not null         	|
+| comment_body          | string (255)  | not null              |
+| createdAt      	| datetime    	| not null         	|
+| updatedAt      	| datetime    	| not null         	|
