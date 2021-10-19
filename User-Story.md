@@ -29,3 +29,10 @@
        - When clicking this button/link the session ends and the user is logged out. 
    - When refreshing the page or traveling to other pages the user does not appear to be logged in 
    - The logged out user can log in with a separate account without issue. 
+
+## Demo User
+
+- As a Project Manager, I can use a Demo Account so that I can use the application without having to use the signup form.  
+   - A link/button appears in the navigation form and/or Login Form titled “Demo Login”  (only when logged out)
+   - When clicking this button/link the user is automatically logged in as a Demo User (a previously created account for testing) without the need to fill out the signup/login form. 
+   - The user is redirected as if they successfully completed the Log In form.
