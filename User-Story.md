@@ -81,7 +81,6 @@
             - I should be able to add multiple albums
             - I should be able to navigate to each album and see all of the photos in that album.
                 - I should be able to access each album and see the photos in that album specifically on a separate page
-                - I should have the option to interact with each photo, such as deleting it from my album
 - As a newly registered logged in user I want my dashboard to be filled with recent photos that I can add to my favorites
 
 ## Photo Page
@@ -89,7 +88,7 @@
     - I should be able to click on an individual photo in an album or the dashboard and view it on a separate page with its relevant information
         - If the photo belongs to me:
             - I should be able to edit/delete the photo
-        - I should be able to add the photo to my favorites or to an album
+        - I should be able to add/remove the photo to my favorites or to one of my albums
         - I should be able to view comments under the photo I clicked on.
             - I should be able to create/edit/delete my own comment on each individual photo.
 
