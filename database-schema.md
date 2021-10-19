@@ -6,8 +6,6 @@
 | last_name       	| string(50)  	| not null         	|
 | email          	| string(150) 	| not null, unique 	|
 | hashed_password 	| string(255) 	| not null         	|
-| albumId       	| integer   	| not null         	|
-| photoId       	| integer      	| not null         	|
 | createdAt      	| datetime    	| not null         	|
 | updatedAt      	| datetime    	| not null         	|
 
