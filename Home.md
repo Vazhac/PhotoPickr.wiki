@@ -6,8 +6,6 @@ Welcome to the RobinHood wiki!
 
 ### [Database Schema](./database-schema)
 
-### [Redux State Shape](./redux-state-shape)
-
 ### [API endpoints](./api-endpoints)
 
 ### [Front End Routes](./front-end-routes)
