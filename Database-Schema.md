@@ -30,6 +30,7 @@
 | Column Name    	| Data Type   	| Details          	|
 |----------------	|-------------	|------------------	|
 | id             	| integer     	| primary key      	|
+| user_id       	| integer  	| foreign key        	|
 | album_id       	| integer  	| foreign key        	|
 | photo_name        	| string(50)  	| not null         	|
 | createdAt      	| datetime    	| not null         	|
