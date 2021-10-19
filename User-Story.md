@@ -22,23 +22,6 @@
               and repopulate the form with my valid entries (except my password).
                 - So that I can try again without needing to refill the forms I entered valid information into.
 
-## Log out
-- As a Logged In User, I can log out of my account so I can ensure it isn’t used without my permission. 
-    - A link/button appears in the navigation for Log Out (only when logged in)
-        - When clicking this button/link the session ends and the user is logged out. 
-    - When refreshing the page or traveling to other pages the user does not appear to be logged in 
-    - The logged out user can log in with a separate account without issue. 
-
-## Demo User
-- As a Project Manager, I can use a Demo Account so that I can use the application without having to use the signup form.  
-    - A link/button appears in the navigation form and/or Login Form titled “Demo Login”  (only when logged out)
-    - When clicking this button/link the user is automatically logged in as a Demo User (a previously created account for testing) without the need to fill out the signup/login form. 
-    - The user is redirected as if they successfully completed the Log In form.
-
-## Auth Styling
-- As a User, I would like to see at least basic styling on the signup and login forms so that the application doesn’t appear too similarly to the default application provided. 
-    - Sign up and Login forms have been styled appropriately. 
-
 ## Splash page
 - As an unregistered and/or unauthorized user, I want to be able to interact with multiple things:
     - I would like to be able to click a button that allows me to log in:
@@ -69,6 +52,23 @@
         - I should be able to add the photo to my favorites or to an album
         - I should be able to view comments under the photo I clicked on.
             - I should be able to create/edit/delete a comment on each individual photo.
+
+## Log out
+- As a logged In User, I can log out of my account so I can ensure it isn’t used without my permission. 
+    - A link/button appears in the navigation for Log Out (only when logged in)
+        - When clicking this button/link the session ends and the user is logged out. 
+    - When refreshing the page or traveling to other pages the user does not appear to be logged in 
+    - The logged out user can log in with a separate account without issue. 
+
+## Demo User
+- As a Project Manager, I can use a Demo Account so that I can use the application without having to use the signup form.  
+    - A link/button appears in the navigation form and/or Login Form titled “Demo Login”  (only when logged out)
+    - When clicking this button/link the user is automatically logged in as a Demo User (a previously created account for testing) without the need to fill out the signup/login form. 
+    - The user is redirected as if they successfully completed the Log In form.
+
+## Auth Styling
+- As a User, I would like to see at least basic styling on the signup and login forms so that the application doesn’t appear too similarly to the default application provided. 
+    - Sign up and Login forms have been styled appropriately. 
 
 ## Search Bonus
 - I should be able to search for any tag or album currently available on our site.
