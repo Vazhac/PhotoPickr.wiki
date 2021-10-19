@@ -22,7 +22,7 @@
    - BP = '/photos'
      - endpoint = '/photos' methods=["POST", "PATCH", "DELETE"]
        - updates photos
-    - endpoint = '/<int:id>/comment' methods=["POST", "PATCH", "DELETE"]
+     - endpoint = '/<int:id>/comment' methods=["POST", "PATCH", "DELETE"]
        - updates comments
 
    - BP = '/albums'
