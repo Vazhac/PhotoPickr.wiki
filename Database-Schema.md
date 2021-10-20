@@ -63,6 +63,6 @@
 | id             	| integer     	| primary key      	|
 | album_id       	| integer  	| foreign key        	|
 | photo_id        	| string(50)  	| not null         	|
-| comment_body          | string (255)  | not null              |
+| content               | string (255)  | not null              |
 | createdAt      	| datetime    	| not null         	|
 | updatedAt      	| datetime    	| not null         	|
