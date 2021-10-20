@@ -32,7 +32,8 @@
 | id             	| integer     	| primary key      	|
 | user_id       	| integer  	| foreign key        	|
 | album_id       	| integer  	| foreign key        	|
-| photo_name        	| string(50)  	| not null         	|
+| filename        	| string(80)  	| not null         	|
+| description        	| string(255)  	| not null         	|
 | createdAt      	| datetime    	| not null         	|
 | updatedAt      	| datetime    	| not null         	|
 
