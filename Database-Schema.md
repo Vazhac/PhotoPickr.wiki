@@ -61,8 +61,8 @@
 | Column Name    	| Data Type   	| Details          	|
 |----------------	|-------------	|------------------	|
 | id             	| integer     	| primary key      	|
-| album_id       	| integer  	| foreign key        	|
-| photo_id        	| string(50)  	| not null         	|
+| album_id       	| integer  	| nullable       	|
+| photo_id        	| string(50)  	| foreign key          	|
 | content               | string (255)  | not null              |
 | createdAt      	| datetime    	| not null         	|
 | updatedAt      	| datetime    	| not null         	|
