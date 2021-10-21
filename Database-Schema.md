@@ -12,7 +12,7 @@
 <br>
 <br>
 
-## Albums
+## Album
 | Column Name    	| Data Type   	| Details          	|
 |----------------	|-------------	|------------------	|
 | id             	| integer     	| primary key      	|
@@ -26,7 +26,7 @@
 <br>
 <br>
 
-## Photos
+## Photo
 | Column Name    	| Data Type   	| Details          	|
 |----------------	|-------------	|------------------	|
 | id             	| integer     	| primary key      	|
@@ -57,7 +57,7 @@
 <br>
 <br>
 
-## Comments
+## Comment
 | Column Name    	| Data Type   	| Details          	|
 |----------------	|-------------	|------------------	|
 | id             	| integer     	| primary key      	|
